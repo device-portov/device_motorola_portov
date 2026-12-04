@@ -85,5 +85,8 @@ $(call inherit-product, device/motorola/sm6450-common/common.mk)
 # Vendor
 $(call inherit-product, vendor/motorola/portov/portov-vendor.mk)
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # Wi-Fi
 TARGET_WIFI_VARIANTS := adrastea
