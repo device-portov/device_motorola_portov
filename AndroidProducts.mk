@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_portov.mk
+    $(LOCAL_DIR)/infinity_portov.mk

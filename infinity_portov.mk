@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from portov device
 $(call inherit-product, device/motorola/portov/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Infinity stuff.
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_portov
+PRODUCT_NAME := infinity_portov
 PRODUCT_DEVICE := portov
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
@@ -28,3 +28,11 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=portov_g
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
+
+# Maintainer Name
+INFINITY_MAINTAINER := "Musafir02"
+
+# Whether you are compiling being an OFFICIAL Maintainer:
+INFINITY_BUILD_TYPE := UNOFFICIAL
+
+WITH_GAPPS := true
