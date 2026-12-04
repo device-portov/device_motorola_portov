@@ -2,3 +2,5 @@
 # Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
 blocklist anc_fps_mmi
 blocklist fpc1020_mmi
+blocklist chipone_tddi_v3_mmi
+blocklist ilitek_v4_mmi
